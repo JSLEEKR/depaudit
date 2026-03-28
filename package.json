@@ -1,0 +1,46 @@
+{
+  "name": "depaudit",
+  "version": "1.0.0",
+  "description": "Unified dependency audit CLI: license compliance, security vulnerabilities, and maintainer health in one tool",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "depaudit": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src/",
+    "dev": "ts-node src/cli.ts"
+  },
+  "keywords": [
+    "dependency",
+    "audit",
+    "license",
+    "security",
+    "vulnerability",
+    "cve",
+    "spdx",
+    "npm",
+    "compliance",
+    "health",
+    "maintainer",
+    "cli"
+  ],
+  "author": "JSLEEKR",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JSLEEKR/depaudit.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}
